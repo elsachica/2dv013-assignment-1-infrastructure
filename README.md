@@ -6,7 +6,7 @@ Provisionerar två servrar på Cumulus (OpenStack) via Terraform/OpenTofu och ko
 
 1. Source:a dina OpenStack-credentials:
    ```
-   source eg223ps-2dv013-ht25-openrc.sh
+   source name-openrc.sh
    ```
 2. Exportera din keypair:
    ```
